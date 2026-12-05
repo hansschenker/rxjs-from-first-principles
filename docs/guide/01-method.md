@@ -6,6 +6,16 @@ Instead of starting with a catalogue of operators, begin with elementary computa
 
 The purpose is to reconstruct the mental model, rather than memorize a particular API.
 
+## The Mountain View
+
+![The mountain of understanding — light-grey Alpine rock, green foothills and the magenta RxJS summit flag](/diagrams/mountain-rxjs.svg)
+
+Learning RxJS is like climbing a mountain. At the bottom we see syntax, individual operators and isolated implementation details. As we climb, patterns and strategies emerge, then architecture, and finally the fundamental principles that connect everything. At the summit we recognize RxJS as a coherent whole.
+
+The individual details have not changed — our perspective has changed.
+
+> **The deeper we investigate the foundations, the higher our perspective becomes.**
+
 ## The teaching progression
 
 ```text
