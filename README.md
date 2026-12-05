@@ -4,11 +4,28 @@
 
 This course reconstructs reactive programming from elementary principles: values in space and time, functional composition, causality, state machines, communication protocols, and signal processing. Only after the foundations do we connect them to RxJS vocabulary and execution policies.
 
-Developed by Hans Schenker with **ChatGPT (GPT-6.2, OpenAI)** as AI co-author and teaching-material contributor, based on our December 5, 2026 first-principles discussion.
+Developed by Hans Schenker with **ChatGPT (GPT-6.2, OpenAI)** as AI co-author and teaching-material contributor, based on our December 5, 2026 first-principles discussion. See [CONTRIBUTORS](CONTRIBUTORS.md).
 
-See the [course](docs/index.md) and [learning roadmap](docs/guide/01-method.md).
+## Course
+
+| Round | Chapter |
+|---|---|
+| 1 | [The first-principles method](docs/guide/01-method.md) |
+| 2 | [Values, time and computation](docs/guide/02-values.md) |
+| 3 | [Functional programming](docs/guide/03-functions.md) |
+| 4 | [Events, actions and state evolution](docs/guide/04-state.md) |
+| 5 | [State machines](docs/guide/05-machines.md) |
+| 6 | [Communication protocols](docs/guide/06-protocol.md) |
+| 7 | [Signals and signal processing](docs/guide/07-signals.md) |
+| Next | [Control theory (preview)](docs/guide/08-control.md) |
+| Synthesis | [Foundations architecture](docs/guide/09-synthesis.md) |
+| Application | [Bridge to RxJS](docs/guide/10-rxjs-bridge.md) |
+
+The [course homepage](docs/index.md) is served with Vite and VitePress. Chapters 2–7 are deliberately library-independent. The course is an edited teaching edition, not a verbatim chat transcript. Diagrams, worked examples, reasoning questions and qualifications retain the session's central insights.
 
 ## Run locally
+
+Requires Node.js 22 or a compatible supported Node release.
 
 ```sh
 npm install
@@ -16,6 +33,10 @@ npm run docs:dev
 ```
 
 Build: `npm run docs:build`. Preview: `npm run docs:preview`.
+
+## Publish
+
+The included GitHub Actions workflow builds on pushes and pull requests. To publish the site, choose **Settings → Pages → Build and deployment → Source → GitHub Actions**, then run the **Documentation** workflow manually from Actions. To opt into publishing on every push to main, set the repository Actions variable `ENABLE_PAGES` to `true`. The configured default public path is `/rxjs-from-first-principles/`; set `DOCS_BASE=/` for a root-domain deployment. A custom domain is not assumed.
 
 ## Teaching philosophy
 

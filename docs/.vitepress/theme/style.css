@@ -1,0 +1,14 @@
+:root {
+  --vp-c-brand-1: #b51572;
+  --vp-c-brand-2: #a51468;
+  --vp-c-brand-3: #8d0e55;
+  --vp-c-brand-soft: rgba(181, 21, 114, .10);
+}
+.dark {
+  --vp-c-brand-1: #f18bc5;
+  --vp-c-brand-2: #e76bad;
+  --vp-c-brand-3: #b51572;
+  --vp-c-brand-soft: rgba(241, 139, 197, .14);
+}
+.vp-doc img { max-width: 100%; height: auto; }
+.vp-doc table { width: 100%; }
