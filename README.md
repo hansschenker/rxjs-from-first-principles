@@ -6,6 +6,14 @@ This course reconstructs reactive programming from elementary principles: values
 
 Developed by Hans Schenker with **ChatGPT (GPT-6.2, OpenAI)** as AI co-author and teaching-material contributor, based on our December 5, 2026 first-principles discussion. See [CONTRIBUTORS](CONTRIBUTORS.md).
 
+## The Mountain View
+
+![The mountain of understanding](docs/public/diagrams/mountain-rxjs.svg)
+
+Learning RxJS is like climbing a mountain: syntax and operators give way to patterns, strategies, architecture and first principles. At the summit we see how the details belong together.
+
+> **The deeper we investigate the foundations, the higher our perspective becomes.**
+
 ## Course
 
 | Round | Chapter |
