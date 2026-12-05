@@ -2,6 +2,8 @@
 
 > Understand the problem. Discover the principle. Derive the architecture.
 
+Our [opening chapter](00-computation-model.md) identifies RxJS as an implementation of a reactive computation model. We now work from first principles to understand why its computational relationships and execution policies take the form they do.
+
 Instead of starting with a catalogue of operators, begin with elementary computational necessities. Why do we need to describe values that become available later? What is the difference between describing a computation and executing it? Why does communication need a lifecycle? How do we establish dependencies between values that do not exist at the same moment?
 
 The purpose is to reconstruct the mental model, rather than memorize a particular API.

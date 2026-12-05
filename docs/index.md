@@ -3,11 +3,11 @@ layout: home
 hero:
   name: RxJS
   text: From First Principles Thinking
-  tagline: Understand why reactive programming exists before learning how to use it.
+  tagline: Understand the reactive computation model before learning its operators.
   actions:
     - theme: brand
       text: Start the journey
-      link: /guide/01-method
+      link: /guide/00-computation-model
     - theme: alt
       text: Foundations architecture
       link: /guide/09-synthesis
@@ -34,6 +34,18 @@ features:
     details: Recognize operators as implementations of computational strategies.
     link: /guide/10-rxjs-bridge
 ---
+
+## RxJS as a Reactive Computation Model
+
+> **RxJS is the JavaScript implementation of a Reactive Extensions computation model, in which computations are described as composable relationships between typed signals that unfold over time.**
+
+A reactive computation model is the most general perspective we adopt in this course. Its communication protocol explains how information flows; signal processing explains how it is transformed; composition algebra explains how computational relationships are assembled.
+
+We teach the computation model first, the architecture second, computational strategies third, and operators last.
+
+**Learn the model, and the library begins to explain itself.**
+
+[Explore the Reactive Computation Model](./guide/00-computation-model.md).
 
 ## The Mountain View
 

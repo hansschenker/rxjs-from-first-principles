@@ -6,6 +6,18 @@ This course reconstructs reactive programming from elementary principles: values
 
 Developed by Hans Schenker with **ChatGPT (GPT-6.2, OpenAI)** as AI co-author and teaching-material contributor, based on our December 5, 2026 first-principles discussion. See [CONTRIBUTORS](CONTRIBUTORS.md).
 
+## RxJS as a Reactive Computation Model
+
+> **RxJS is the JavaScript implementation of a Reactive Extensions computation model, in which computations are described as composable relationships between typed signals that unfold over time.**
+
+A reactive computation model is the most general perspective we adopt in this course. Its communication protocol explains how information flows; signal processing explains how it is transformed; composition algebra explains how computational relationships are assembled.
+
+We teach the computation model first, the architecture second, computational strategies third, and operators last.
+
+**Learn the model, and the library begins to explain itself.**
+
+Read the [opening chapter: The Reactive Computation Model](docs/guide/00-computation-model.md).
+
 ## The Mountain View
 
 ![The mountain of understanding](docs/public/diagrams/mountain-rxjs.svg)
@@ -18,6 +30,7 @@ Learning RxJS is like climbing a mountain: syntax and operators give way to patt
 
 | Round | Chapter |
 |---|---|
+| 0 | [The Reactive Computation Model](docs/guide/00-computation-model.md) |
 | 1 | [The first-principles method](docs/guide/01-method.md) |
 | 2 | [Values, time and computation](docs/guide/02-values.md) |
 | 3 | [Functional programming](docs/guide/03-functions.md) |

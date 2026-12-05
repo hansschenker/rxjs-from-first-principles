@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 const chapters = [
+  ['00-computation-model', '0 · Reactive Computation Model'],
   ['01-method', '1 · First Principles Thinking'],
   ['02-values', '2 · Values, Time and Computation'],
   ['03-functions', '3 · Functional Programming'],
@@ -20,7 +21,7 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'RxJS · First Principles',
     nav: [
-      { text: 'Course', link: '/guide/01-method' },
+      { text: 'Course', link: '/guide/00-computation-model' },
       { text: 'Synthesis', link: '/guide/09-synthesis' },
       { text: 'RxJS Bridge', link: '/guide/10-rxjs-bridge' }
     ],
